@@ -27,6 +27,8 @@ For every smooth projective curve X of genus at least two over a number field K,
 
 - [[programs/effective-mordell-conjecture-for-curves-of-genus-at-leas/pm-087-formalize|Formalize Effective Mordell Conjecture for Curves of Genus at Least Two in Lean 4]] `verified` · w20
 - [[programs/effective-mordell-conjecture-for-curves-of-genus-at-leas/pm-087-frontier|Map barriers, subcases & attack frontier for Effective Mordell Conjecture for Curves of Genus at Least Two]] `verified` · w30
+- [[programs/effective-mordell-conjecture-for-curves-of-genus-at-leas/frt_9efdad532bdc|Push the frontier: Effective Mordell Conjecture for Curves of Genus at Least Two]] `verified` · w60
+- [[programs/effective-mordell-conjecture-for-curves-of-genus-at-leas/task_65a74b7298850bbe|Extend the projective-root test to superelliptic twists]] `verified` · w10
 
 <!-- agihome:end -->
 

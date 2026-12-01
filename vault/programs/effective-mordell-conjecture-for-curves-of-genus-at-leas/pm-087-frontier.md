@@ -6,7 +6,7 @@ title: "Map barriers, subcases & attack frontier for Effective Mordell Conjectur
 kind: "think"
 status: "verified"
 weight: 30
-downstream: 0
+downstream: 2
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/effective-mordell-conjecture-for-curves-of-genus-at-leas/#step-pm-087-frontier"
@@ -29,6 +29,10 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 ### Requires
 
 - [[programs/effective-mordell-conjecture-for-curves-of-genus-at-leas/pm-087-formalize|Formalize Effective Mordell Conjecture for Curves of Genus at Least Two in Lean 4]]
+
+### Unlocks
+
+- [[programs/effective-mordell-conjecture-for-curves-of-genus-at-leas/frt_9efdad532bdc|Push the frontier: Effective Mordell Conjecture for Curves of Genus at Least Two]]
 
 <!-- agihome:end -->
 

@@ -6,7 +6,7 @@ title: "Formalize Effective Mordell Conjecture for Curves of Genus at Least Two 
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 1
+downstream: 3
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/effective-mordell-conjecture-for-curves-of-genus-at-leas/#step-pm-087-formalize"
@@ -29,6 +29,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Effecti
 ### Unlocks
 
 - [[programs/effective-mordell-conjecture-for-curves-of-genus-at-leas/pm-087-frontier|Map barriers, subcases & attack frontier for Effective Mordell Conjecture for Curves of Genus at Least Two]]
+- [[programs/effective-mordell-conjecture-for-curves-of-genus-at-leas/frt_9efdad532bdc|Push the frontier: Effective Mordell Conjecture for Curves of Genus at Least Two]]
 
 <!-- agihome:end -->
 
